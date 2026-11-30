@@ -128,3 +128,11 @@
 |alt2-mtalk.google.com^$dnsrewrite=2.26.27.207
 |lamssettings-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |xgapromomanager-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|chromesyncpasswords-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|clients2.google.com^$dnsrewrite=2.26.27.207
+|www.googletagmanager.com^$dnsrewrite=2.26.27.207
+|accountcapabilities-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|securitydomain-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|accounts.google.com^$dnsrewrite=2.26.27.207
+|ajax.googleapis.com^$dnsrewrite=2.26.27.207
+|maps.googleapis.com^$dnsrewrite=2.26.27.207
