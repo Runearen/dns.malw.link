@@ -140,3 +140,6 @@
 |nearbysharing-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |phonedeviceverification-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |firebaseremoteconfigrealtime.googleapis.com^$dnsrewrite=2.26.27.207
+|restrictedapps-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|alt5-mtalk.google.com^$dnsrewrite=2.26.27.207
+|google.com^$dnsrewrite=2.26.27.207
