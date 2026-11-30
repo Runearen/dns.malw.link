@@ -150,3 +150,4 @@
 |dl.google.com^$dnsrewrite=2.26.27.207
 |instantmessaging-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |messages.google.com^$dnsrewrite=2.26.27.207
+|realtimesupport.clients6.google.com^$dnsrewrite=2.26.27.207
