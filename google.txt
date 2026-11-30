@@ -136,3 +136,7 @@
 |accounts.google.com^$dnsrewrite=2.26.27.207
 |ajax.googleapis.com^$dnsrewrite=2.26.27.207
 |maps.googleapis.com^$dnsrewrite=2.26.27.207
+|digitalassetlinks.googleapis.com^$dnsrewrite=2.26.27.207
+|nearbysharing-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|phonedeviceverification-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|firebaseremoteconfigrealtime.googleapis.com^$dnsrewrite=2.26.27.207
