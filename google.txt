@@ -142,4 +142,11 @@
 |firebaseremoteconfigrealtime.googleapis.com^$dnsrewrite=2.26.27.207
 |restrictedapps-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |alt5-mtalk.google.com^$dnsrewrite=2.26.27.207
-|google.com^$dnsrewrite=2.26.27.207
+|google.com^$dnsrewrite=2.26.27.207^$dnsrewrite=2.26.27.207
+|firebaseinappmessaging.googleapis.com^$dnsrewrite=2.26.27.207
+|lens-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|pagead2.googlesyndication.com^$dnsrewrite=2.26.27.207
+|androidtvlauncherxfe-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|dl.google.com^$dnsrewrite=2.26.27.207
+|instantmessaging-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|messages.google.com^$dnsrewrite=2.26.27.207
