@@ -169,3 +169,8 @@
 |androidpay-users-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |sticker-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |xga-serving-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|passwordsleakcheck-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|play.google.com^$dnsrewrite=2.26.27.207
+|ep2.adtrafficquality.google^$dnsrewrite=2.26.27.207
+|lens.usercontent.google.com^$dnsrewrite=2.26.27.207
+|ep1.adtrafficquality.google^$dnsrewrite=2.26.27.207
