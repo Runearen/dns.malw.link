@@ -174,6 +174,12 @@
 |ep2.adtrafficquality.google^$dnsrewrite=2.26.27.207
 |lens.usercontent.google.com^$dnsrewrite=2.26.27.207
 |ep1.adtrafficquality.google^$dnsrewrite=2.26.27.207
-pubads.g.doubleclick.net
-verifiablecredentials-pa.googleapis.com
-nearbydevices-pa.googleapis.com
+|i.ytimg.com^$dnsrewrite=2.26.27.207
+|pubads.g.doubleclick.net^$dnsrewrite=2.26.27.207
+|static.doubleclick.net^$dnsrewrite=2.26.27.207
+|s0.2mdn.net^$dnsrewrite=2.26.27.207
+|s1.2mdn.net^$dnsrewrite=2.26.27.207
+|redirector.gvt1.com^$dnsrewrite=2.26.27.207
+|redirector.gvt1-cn.com^$dnsrewrite=2.26.27.207
+|verifiablecredentials-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|nearbydevices-pa.googleapis.com^$dnsrewrite=2.26.27.207
