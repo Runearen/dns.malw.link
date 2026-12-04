@@ -183,3 +183,4 @@
 |redirector.gvt1-cn.com^$dnsrewrite=2.26.27.207
 |verifiablecredentials-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |nearbydevices-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|firebase.googleapis.com^$dnsrewrite=2.26.27.207
