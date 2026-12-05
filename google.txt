@@ -184,3 +184,8 @@
 |verifiablecredentials-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |nearbydevices-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |firebase.googleapis.com^$dnsrewrite=2.26.27.207
+|alt1-mtalk.google.com^$dnsrewrite=2.26.27.207
+|calendarpushsubscription-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|policies.google.com^$dnsrewrite=2.26.27.207
+|alt3-mtalk.google.com^$dnsrewrite=2.26.27.207
+|clienttracing-pa.googleapis.com^$dnsrewrite=2.26.27.207
