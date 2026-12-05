@@ -189,3 +189,6 @@
 |policies.google.com^$dnsrewrite=2.26.27.207
 |alt3-mtalk.google.com^$dnsrewrite=2.26.27.207
 |clienttracing-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|accounts.youtube.com^$dnsrewrite=2.26.27.207
+|flexagon-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|feedback-pa.googleapis.com^$dnsrewrite=2.26.27.207
