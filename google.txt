@@ -192,3 +192,4 @@
 |accounts.youtube.com^$dnsrewrite=2.26.27.207
 |flexagon-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |feedback-pa.googleapis.com^$dnsrewrite=2.26.27.207
+|ulp1p-pa.googleapis.com^$dnsrewrite=2.26.27.207
