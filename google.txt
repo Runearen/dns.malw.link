@@ -194,3 +194,5 @@
 |feedback-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |ulp1p-pa.googleapis.com^$dnsrewrite=2.26.27.207
 |ai.google.dev^$dnsrewrite=2.26.27.207
+|remoteprovisioning.googleapis.com^$dnsrewrite=2.26.27.207
+|firebase-settings.crashlytics.com^$dnsrewrite=2.26.27.207
